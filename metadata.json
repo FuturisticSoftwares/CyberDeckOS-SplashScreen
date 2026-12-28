@@ -1,11 +1,11 @@
 {
   "KPlugin": {
     "Authors": [{ "Email": "security@futuristicsoftwares.github.io", "Name": "FuturisticSoftwares (Team White Hat / PinoyUnknown)" }],
-    "Description": "Animated Holographic Orbital Reticle Boot Splash Screen for CyberDeckOS PROFESSIONAL",
+    "Description": "Animated Holographic Orbital Reticle Boot Splash Screen for CyberDeckOS PROFESSIONAL v2.5.0 (CyberShield Apex)",
     "Id": "org.futuristicsoftwares.cyberdeckos.splash",
     "License": "GPL-3.0-or-later",
     "Name": "CyberDeckOS Animated SplashScreen",
-    "Version": "1.0.0",
+    "Version": "2.5.0",
     "Website": "https://github.com/FuturisticSoftwares/CyberDeckOS-SplashScreen"
   },
   "KPackageStructure": "Plasma/LookAndFeel"
