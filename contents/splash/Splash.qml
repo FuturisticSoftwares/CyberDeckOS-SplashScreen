@@ -1,4 +1,4 @@
-import QtQuick 2.15
+import QtQuick
 
 // CyberDeckOS PROFESSIONAL v3.2.1 (NEON APEX ULTRA) — 10 BIGGER Cinematic Staggered Pop-Out Multi-Terminal Holographic KDE Splash Screen
 Rectangle {
@@ -176,7 +176,7 @@ Rectangle {
             radius: 0
             color: "#dc030b1a"
             border.color: accentColor
-            border.width: 1.6
+            border.width: 2
             opacity: 0
             scale: 0.84
             clip: true
@@ -203,14 +203,14 @@ Rectangle {
             }
 
             // Sharp Tactical 4-Corner Reticle L-Brackets
-            Rectangle { width: 16; height: 2.5; color: subColor; anchors.top: parent.top; anchors.left: parent.left }
-            Rectangle { width: 2.5; height: 16; color: subColor; anchors.top: parent.top; anchors.left: parent.left }
-            Rectangle { width: 16; height: 2.5; color: subColor; anchors.top: parent.top; anchors.right: parent.right }
-            Rectangle { width: 2.5; height: 16; color: subColor; anchors.top: parent.top; anchors.right: parent.right }
-            Rectangle { width: 16; height: 2.5; color: subColor; anchors.bottom: parent.bottom; anchors.left: parent.left }
-            Rectangle { width: 2.5; height: 16; color: subColor; anchors.bottom: parent.bottom; anchors.left: parent.left }
-            Rectangle { width: 16; height: 2.5; color: subColor; anchors.bottom: parent.bottom; anchors.right: parent.right }
-            Rectangle { width: 2.5; height: 16; color: subColor; anchors.bottom: parent.bottom; anchors.right: parent.right }
+            Rectangle { width: 16; height: 3; color: subColor; anchors.top: parent.top; anchors.left: parent.left }
+            Rectangle { width: 3; height: 16; color: subColor; anchors.top: parent.top; anchors.left: parent.left }
+            Rectangle { width: 16; height: 3; color: subColor; anchors.top: parent.top; anchors.right: parent.right }
+            Rectangle { width: 3; height: 16; color: subColor; anchors.top: parent.top; anchors.right: parent.right }
+            Rectangle { width: 16; height: 3; color: subColor; anchors.bottom: parent.bottom; anchors.left: parent.left }
+            Rectangle { width: 3; height: 16; color: subColor; anchors.bottom: parent.bottom; anchors.left: parent.left }
+            Rectangle { width: 16; height: 3; color: subColor; anchors.bottom: parent.bottom; anchors.right: parent.right }
+            Rectangle { width: 3; height: 16; color: subColor; anchors.bottom: parent.bottom; anchors.right: parent.right }
 
             // Inner vertical scanning highlight sweep
             Rectangle {
@@ -238,7 +238,7 @@ Rectangle {
                     Text {
                         text: panelTitle
                         color: accentColor
-                        font.family: "JetBrains Mono"; font.pixelSize: 10.5; font.bold: true
+                        font.family: "JetBrains Mono"; font.pixelSize: 11; font.bold: true
                     }
                 }
                 Text {
@@ -246,7 +246,7 @@ Rectangle {
                     anchors.right: parent.right; anchors.rightMargin: 9
                     text: "SCAN " + Math.min(100, Math.max(18, ((root.tick * 8 + scrollShift * 17) % 101))) + "%"
                     color: subColor
-                    font.family: "JetBrains Mono"; font.pixelSize: 9.5; font.bold: true
+                    font.family: "JetBrains Mono"; font.pixelSize: 10; font.bold: true
                 }
             }
 
@@ -264,7 +264,7 @@ Rectangle {
                         property string lineTxt: linesData.length > 0 ? linesData[lineIdx] : ""
                         text: (index === visibleRows - 1 && (root.tick % 2 === 0)) ? lineTxt : lineTxt.replace(" █", "")
                         color: lineTxt.indexOf("$") === 0 ? accentColor : ((index === visibleRows - 1 || lineTxt.indexOf("[PASS") === 0 || lineTxt.indexOf("[ OK ]") === 0) ? subColor : "#dff6ff")
-                        font.family: "JetBrains Mono"; font.pixelSize: 10.2
+                        font.family: "JetBrains Mono"; font.pixelSize: 10
                         font.bold: (index === 0 || index === visibleRows - 1)
                     }
                 }
@@ -446,7 +446,7 @@ Rectangle {
             anchors.top: titleTxt.bottom; anchors.topMargin: 3
             text: "NEON APEX ULTRA • 10-HUD DEFENSE & OSINT OS"
             color: "#6aff9c"
-            font.family: "JetBrains Mono"; font.pixelSize: 10.5; font.bold: true
+            font.family: "JetBrains Mono"; font.pixelSize: 11; font.bold: true
         }
 
         Rectangle {
@@ -475,7 +475,7 @@ Rectangle {
             elide: Text.ElideRight
             text: stageLabels[Math.min(stageLabels.length - 1, Math.max(0, root.stage))]
             color: "#38ecff"
-            font.family: "JetBrains Mono"; font.pixelSize: 9.5; font.bold: true
+            font.family: "JetBrains Mono"; font.pixelSize: 10; font.bold: true
         }
     }
 }
