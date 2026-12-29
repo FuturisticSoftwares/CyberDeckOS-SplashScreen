@@ -1,6 +1,6 @@
 import QtQuick 2.15
 
-// CyberDeckOS PROFESSIONAL v2.5.0 (CyberShield Apex) — Animated Holographic KDE Plasma Splash Screen
+// CyberDeckOS PROFESSIONAL v3.0.0 (NEON APEX) â€” Animated Holographic KDE Plasma Splash Screen
 Rectangle {
     id: root
     color: "#020612"
@@ -12,7 +12,7 @@ Rectangle {
         "[3/6] MOUNTING ZERO-LEAK TOR SHIELD, WIREGUARD & PROXYCHAINS...",
         "[4/6] LOADING CYBERSHIELD ANTI-DDOS & CYBERTRACE OSINT DECK...",
         "[5/6] SYNCING CYBERCONKY v3.5.2 & OFFICIAL CYBERDECKOS THEME...",
-        "[6/6] CYBERDECK OS v2.5.0 CYBERSHIELD APEX — READY FOR OPERATOR"
+        "[6/6] CYBERDECK OS v3.0.0 NEON APEX â€” READY FOR OPERATOR"
     ]
 
     // Subtle 4K Cryo Earth backdrop
@@ -92,7 +92,7 @@ Rectangle {
                 var ctx = getContext("2d");
                 ctx.reset();
                 var cx = width / 2, cy = height / 2;
-                ctx.strokeStyle = "#9b5cff";
+                ctx.strokeStyle = "#ff2cf5";
                 ctx.lineWidth = 2.0;
                 for (var i = 0; i < 6; i++) {
                     ctx.beginPath();
@@ -150,7 +150,7 @@ Rectangle {
             anchors.horizontalCenter: parent.horizontalCenter
             anchors.top: titleTxt.bottom
             anchors.topMargin: 6
-            text: "PROFESSIONAL v2.5.0 CYBERSHIELD APEX  //  FUTURISTICSOFTWARES.DEV"
+            text: "PROFESSIONAL v3.0.0 NEON APEX  //  FUTURISTICSOFTWARES.DEV"
             color: "#6aff9c"
             font.family: "JetBrains Mono"
             font.pixelSize: 11
