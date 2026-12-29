@@ -117,15 +117,24 @@ Rectangle {
             var w = width, h = height;
             ctx.clearRect(0, 0, w, h);
 
-            var offset = (root.tick * 5) % 48;
-            ctx.strokeStyle = "rgba(0, 245, 255, 0.085)";
+            var cell = 84;
+            var ox = (root.tick * 2) % cell;
+            var oy = (root.tick * 1) % cell;
+            var pulse = 0.72 + 0.28 * Math.sin(root.tick * 0.08);
+            ctx.strokeStyle = "rgba(0, 235, 255, " + (0.042 * pulse).toFixed(4) + ")";
             ctx.lineWidth = 1;
-            for (var x = offset; x < w; x += 48) {
+            for (var x = ox; x < w; x += cell) {
                 ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke();
             }
-            ctx.strokeStyle = "rgba(255, 44, 245, 0.075)";
-            for (var y = offset; y < h; y += 48) {
+            ctx.strokeStyle = "rgba(195, 65, 255, " + (0.032 * pulse).toFixed(4) + ")";
+            for (var y = oy; y < h; y += cell) {
                 ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke();
+            }
+            ctx.fillStyle = "rgba(106, 255, 156, " + (0.14 * pulse).toFixed(4) + ")";
+            for (var ix = ox; ix < w; ix += cell) {
+                for (var iy = oy; iy < h; iy += cell) {
+                    ctx.fillRect(ix - 1, iy - 1, 2, 2);
+                }
             }
 
             for (var p = 0; p < 42; p++) {
