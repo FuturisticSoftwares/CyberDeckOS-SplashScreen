@@ -2,7 +2,7 @@ import QtQuick
 
 // CyberDeckOS v3.4.0 — WhiteHatDev | FuturisticSoftwares
 // Monochrome Hollywood Hacking Sci-Fi + Government-Tactical KDE Plasma 6 SplashScreen
-// ZERO 'Neon Apex' branding — Prioritizes Official Mission, Operator Login Sequence & Classified Tactical HUD
+// Pure WhiteHatDev | FuturisticSoftwares Branding — Official Mission, Operator Login Sequence & Classified Tactical HUD
 Rectangle {
     id: root
     color: "#02060b"
